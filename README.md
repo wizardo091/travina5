@@ -340,3 +340,10 @@ If you found bug please use [Issues](https://github.com/phoomin2012/travian-king
 Use **watch** button if you want to know about activities.<br>
 If you **like** this project, please give **star**.<br>
 ***THANKS***
+
+# Reference Videos and APK
+
+- APK (https://drive.google.com/file/d/1Go8tA8OO6v0rkSfLbHYaUEJhdGs0ZXOV/view?usp=sharing)
+- Video 1 (https://drive.google.com/file/d/1XIblaau5qPGovEqQRX_N7ivLy2J1VDOI/view?usp=sharing)
+- Video 2 (https://drive.google.com/file/d/1cxEgnJ-5vIVJr68zYuuLNMUliSxXI_TY/view?usp=sharing)
+- Video 3 (https://drive.google.com/file/d/1nNrB7XzrSIfWLgv5ePwX0_mpmjIajDcz/view?usp=sharing)
